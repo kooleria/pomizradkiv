@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #000000;
+  --color-cream: #F5EBD6;
+  --color-muted: #BDB5A3;
+  --color-border: #1F1D1A;
+  --color-hint: #7A7468;
+  --color-red: #D63B30;
+}
+
+html {
+  background-color: var(--color-bg);
+  color: var(--color-cream);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #000000;
+  color: #F5EBD6;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Vertical text utility */
+.text-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+}
+
+/* Editorial label */
+.label {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #7A7468;
+}
+
+/* Thin divider */
+.divider {
+  border-color: #1F1D1A;
+  border-width: 0.5px;
+}
+
+/* Brutalist button base */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 24px;
+  border-radius: 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn-red {
+  background-color: #D63B30;
+  color: #000000;
+  border: 1px solid #D63B30;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #F5EBD6;
+  border: 0.5px solid #F5EBD6;
+}
+
+/* FAQ accordion */
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Hide vertical bar on open state (turns + into –) */
+details[open] .details-plus-v {
+  opacity: 0;
+}
